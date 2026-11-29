@@ -1,6 +1,39 @@
 [
   {
     "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Jerzees, Collegetröja, Strl: M",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Jerzees",
+    "size": "",
+    "url": "https://www.sellpy.se/item/APLaiy0cta",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-8/UUDd4oAiF9-20b6-0.jpg",
+    "found_at": "2026-11-29T10:22:00Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Peak Performance, Coachjacka, Strl: S",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Peak Performance",
+    "size": "",
+    "url": "https://www.sellpy.se/item/X06JoJaOFW",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-15/IGE1HUsPaL-f80e-0.jpg",
+    "found_at": "2026-11-29T10:22:04Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Black Kaviar, Shearlingjacka, Strl: M",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Black Kaviar",
+    "size": "",
+    "url": "",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-13/uit18MWGBA-da5a-0.jpg",
+    "found_at": "2026-11-29T10:22:04Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
     "title": "Fruit of the Loom, Tröja, Strl: S",
     "price": 65,
     "currency": "SEK",
@@ -625,38 +658,5 @@
     "url": "https://www.sellpy.se/item/hioEEy1ZUd",
     "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-4-k-4/WCI2fraS2e-f78c-0.jpg",
     "found_at": "2026-11-26T22:21:14Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Walbusch, Jacka, Strl: M",
-    "price": 65,
-    "currency": "SEK",
-    "brand": "Walbusch",
-    "size": "",
-    "url": "https://www.sellpy.se/item/UKhGql38ck",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-15-k-6/hioEEy1ZUd-b164-0.jpg",
-    "found_at": "2026-11-26T22:21:15Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "North Bend, Softshelljacka, Strl: M",
-    "price": 35,
-    "currency": "SEK",
-    "brand": "North Bend",
-    "size": "",
-    "url": "https://www.sellpy.se/item/UTgw121YD4",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-6/UKhGql38ck-3a35-0.jpg",
-    "found_at": "2026-11-26T22:21:16Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Zara Man, Rock, Strl: S",
-    "price": 45,
-    "currency": "SEK",
-    "brand": "Zara Man",
-    "size": "",
-    "url": "https://www.sellpy.se/item/F3uTRi8qhM",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-16/UTgw121YD4-ac11-0.jpg",
-    "found_at": "2026-11-26T22:21:17Z"
   }
 ]
