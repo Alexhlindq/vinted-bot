@@ -1,5 +1,49 @@
 [
   {
+    "search_name": "Sellpy - Levis Jeans (kategori)",
+    "title": "Levi's Premium, Jeans, Strl: S",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Levi's Premium",
+    "size": "",
+    "url": "https://www.sellpy.se/item/KDL4Fw5FsI",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-hanging-17-l-4/KDL4Fw5FsI-1289-0.jpg",
+    "found_at": "2026-11-30T09:51:16Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Fruit of the Loom, Tröja, Strl: S",
+    "price": 65,
+    "currency": "SEK",
+    "brand": "Fruit of the Loom",
+    "size": "",
+    "url": "https://www.sellpy.se/item/Y7DKA51pNZ",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-12/giPdD05ET8-ff3e-0.jpg",
+    "found_at": "2026-11-30T09:51:39Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Divided by H&M, Bomberjacka, Strl: S",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Divided by H&M",
+    "size": "",
+    "url": "https://www.sellpy.se/item/sC3lPHEmB4",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-10/KyvBUuDgXo-3f52-0.jpg",
+    "found_at": "2026-11-30T09:51:43Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Björn Borg, Bomberjacka, Strl: M",
+    "price": 65,
+    "currency": "SEK",
+    "brand": "Björn Borg",
+    "size": "",
+    "url": "",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-1-k-6/48sE5Nt2Ne-e1ad-0.jpg",
+    "found_at": "2026-11-30T09:51:44Z"
+  },
+  {
     "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
     "title": "Uniqlo, Tröja, Strl: S",
     "price": 35,
@@ -614,49 +658,5 @@
     "url": "https://www.sellpy.se/item/IGE1HUsPaL",
     "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-7/mTO1AuRpH5-b439-0.jpg",
     "found_at": "2026-11-27T14:08:46Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Peak Performance, Coachjacka, Strl: S",
-    "price": 75,
-    "currency": "SEK",
-    "brand": "Peak Performance",
-    "size": "",
-    "url": "https://www.sellpy.se/item/KUtlSuBNR1",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-15/IGE1HUsPaL-f80e-0.jpg",
-    "found_at": "2026-11-27T14:08:47Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Everest, Bomberjacka, Strl: S",
-    "price": 35,
-    "currency": "SEK",
-    "brand": "Everest",
-    "size": "",
-    "url": "https://www.sellpy.se/item/xN5RY9krim",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-10/s15H24D1QF-958c-0.jpg",
-    "found_at": "2026-11-27T14:08:49Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Dobber, Ytterväst, Strl: S",
-    "price": 50,
-    "currency": "SEK",
-    "brand": "Dobber",
-    "size": "",
-    "url": "https://www.sellpy.se/item/48sE5Nt2Ne",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-9/HNIae1eS62-153c-0.jpg",
-    "found_at": "2026-11-27T14:08:51Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Lager 157, Lättviktsjacka, Strl: S",
-    "price": 35,
-    "currency": "SEK",
-    "brand": "Lager 157",
-    "size": "",
-    "url": "https://www.sellpy.se/item/5HUiy5EmvO",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-14/k8o2taBati-6871-0.jpg",
-    "found_at": "2026-11-27T14:08:52Z"
   }
 ]
