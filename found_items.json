@@ -1,6 +1,105 @@
 [
   {
     "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Under Armour, Huvtröja, Strl: M",
+    "price": 55,
+    "currency": "SEK",
+    "brand": "Under Armour",
+    "size": "",
+    "url": "https://www.sellpy.se/item/nnTh9DFy2F",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-1-k-6/PMzaprAaXi-56b0-0.jpg",
+    "found_at": "2026-12-04T23:46:47Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Zoo York, Huvtröja, Strl: M",
+    "price": 65,
+    "currency": "SEK",
+    "brand": "Zoo York",
+    "size": "",
+    "url": "https://www.sellpy.se/item/g63Byef2I0",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-12/fQw3RSU4Qf-c302-0.jpg",
+    "found_at": "2026-12-04T23:46:48Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Gap, Collegetröja, Strl: S",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Gap",
+    "size": "",
+    "url": "https://www.sellpy.se/item/vp28bEPrlE",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-1/sbD1xZRAkB-9735-0.jpg",
+    "found_at": "2026-12-04T23:46:49Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Zara, Polotröja, Strl: M",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Zara",
+    "size": "",
+    "url": "https://www.sellpy.se/item/LP3GHcaAq9",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-13/eiwhyu9qlY-5a0a-0.jpg",
+    "found_at": "2026-12-04T23:46:50Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
+    "title": "Zara Man, Tröja, Strl: S",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "Zara Man",
+    "size": "",
+    "url": "",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-6-k-2/LP3GHcaAq9-4e8a-0.jpg",
+    "found_at": "2026-12-04T23:46:51Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Scotch & Soda, Jacka, Strl: S",
+    "price": 65,
+    "currency": "SEK",
+    "brand": "Scotch & Soda",
+    "size": "",
+    "url": "https://www.sellpy.se/item/zjB6buCy41",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-9/DAYiOJOJAt-6df2-0.jpg",
+    "found_at": "2026-12-04T23:46:56Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Riley, Överskjorta, Strl: M",
+    "price": 70,
+    "currency": "SEK",
+    "brand": "Riley",
+    "size": "",
+    "url": "https://www.sellpy.se/item/xWBjv7hI5C",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-7/zjB6buCy41-ca7b-0.jpg",
+    "found_at": "2026-12-04T23:46:57Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "East West, Överskjorta, Strl: M",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "East West",
+    "size": "",
+    "url": "",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-4-k-7/xWBjv7hI5C-64b6-0.jpg",
+    "found_at": "2026-12-04T23:46:58Z"
+  },
+  {
+    "search_name": "Sellpy - Grova stickade koftor",
+    "title": "Divided by H&M, Kofta, Strl: M",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Divided by H&M",
+    "size": "",
+    "url": "https://www.sellpy.se/item/IDX4uzoK0c",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-8/IDX4uzoK0c-c868-0.jpg",
+    "found_at": "2026-12-04T23:47:03Z"
+  },
+  {
+    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
     "title": "Boomerang, Collegetröja, Strl: M",
     "price": 35,
     "currency": "SEK",
@@ -559,104 +658,5 @@
     "url": "https://www.sellpy.se/item/JwVXxIzX9k",
     "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-4-k-10/JwVXxIzX9k-d340-0.jpg",
     "found_at": "2026-12-03T12:36:43Z"
-  },
-  {
-    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
-    "title": "Ed Hardy, Huvtröja, Strl: M",
-    "price": 55,
-    "currency": "SEK",
-    "brand": "Ed Hardy",
-    "size": "",
-    "url": "https://www.sellpy.se/item/v9inM79rAE",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-4-k-2/8fFDXUAFyQ-f0d6-0.jpg",
-    "found_at": "2026-12-02T10:05:18Z"
-  },
-  {
-    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
-    "title": "Jerzees, Collegetröja, Strl: M",
-    "price": 29,
-    "currency": "SEK",
-    "brand": "Jerzees",
-    "size": "",
-    "url": "https://www.sellpy.se/item/ZfttAQd5fi",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-8/UUDd4oAiF9-20b6-0.jpg",
-    "found_at": "2026-12-02T10:05:19Z"
-  },
-  {
-    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
-    "title": "These Glory Days, Collegetröja, Strl: S",
-    "price": 50,
-    "currency": "SEK",
-    "brand": "These Glory Days",
-    "size": "",
-    "url": "https://www.sellpy.se/item/s6FSd8Dncc",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-9-k-2/ZfttAQd5fi-af99-0.jpg",
-    "found_at": "2026-12-02T10:05:24Z"
-  },
-  {
-    "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
-    "title": "The Who, Huvtröja, Strl: M/L",
-    "price": 65,
-    "currency": "SEK",
-    "brand": "The Who",
-    "size": "",
-    "url": "https://www.sellpy.se/item/Oad02Pkycw",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-16/KGY5LfEkhn-e3b0-0.jpg",
-    "found_at": "2026-12-02T10:05:26Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "The North Face, Fleecejacka, Strl: M",
-    "price": 75,
-    "currency": "SEK",
-    "brand": "The North Face",
-    "size": "",
-    "url": "https://www.sellpy.se/item/NcG9YIWVOa",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-9/bTIlufVhpD-2828-0.jpg",
-    "found_at": "2026-12-02T10:05:29Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Cubus, Vinterjacka, Strl: M",
-    "price": 50,
-    "currency": "SEK",
-    "brand": "Cubus",
-    "size": "",
-    "url": "https://www.sellpy.se/item/xL1qCMJWA3",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-4/F3uTRi8qhM-1b1f-0.jpg",
-    "found_at": "2026-12-02T10:05:31Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Neuw, Överskjorta, Strl: M",
-    "price": 65,
-    "currency": "SEK",
-    "brand": "Neuw",
-    "size": "",
-    "url": "https://www.sellpy.se/item/LkwNgBpcG2",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-1/M2nsrNTLdi-164c-0.jpg",
-    "found_at": "2026-12-02T10:05:31Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "TCS, Allvädersjacka, Strl: S",
-    "price": 55,
-    "currency": "SEK",
-    "brand": "TCS",
-    "size": "",
-    "url": "https://www.sellpy.se/item/ZJRxU3WN6b",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-5/17LnpNPdmn-8d78-0.jpg",
-    "found_at": "2026-12-02T10:05:32Z"
-  },
-  {
-    "search_name": "Sellpy - Grova stickade koftor",
-    "title": "Sebago, Kofta, Strl: M",
-    "price": 70,
-    "currency": "SEK",
-    "brand": "Sebago",
-    "size": "",
-    "url": "https://www.sellpy.se/item/YGHhlOgW8d",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-9/YGHhlOgW8d-e64e-0.jpg",
-    "found_at": "2026-12-02T10:05:35Z"
   }
 ]
