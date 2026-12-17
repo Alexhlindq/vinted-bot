@@ -1,5 +1,60 @@
 [
   {
+    "search_name": "Sellpy - Levis Jeans (kategori)",
+    "title": "Levi Strauss & Co, Jeans, Strl: M",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Levi Strauss & Co",
+    "size": "",
+    "url": "https://www.sellpy.se/item/EvGpitLyB1",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-hanging-19-l-3/EvGpitLyB1-2471-0.jpg",
+    "found_at": "2026-12-17T07:34:24Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Adidas, Bomberjacka, Strl: S",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Adidas",
+    "size": "",
+    "url": "https://www.sellpy.se/item/R5igCSlGMA",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-13/QwGlNOSUZx-27e6-0.jpg",
+    "found_at": "2026-12-17T07:34:50Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Jacka, Strl: M",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "",
+    "size": "",
+    "url": "https://www.sellpy.se/item/ixp2FHij6O",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-4-k-5/YDCiHlT3Di-2b2f-0.jpg",
+    "found_at": "2026-12-17T07:34:52Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Safarijacka, Strl: S",
+    "price": 35,
+    "currency": "SEK",
+    "brand": "",
+    "size": "",
+    "url": "https://www.sellpy.se/item/sFQPhxlFG0",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-3/PNwH2qUccf-dfb1-0.jpg",
+    "found_at": "2026-12-17T07:34:53Z"
+  },
+  {
+    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
+    "title": "Elvine, Parkas, Strl: M",
+    "price": 75,
+    "currency": "SEK",
+    "brand": "Elvine",
+    "size": "",
+    "url": "",
+    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-7-k-2/HYk81IDX6m-55d5-0.jpg",
+    "found_at": "2026-12-17T07:34:53Z"
+  },
+  {
     "search_name": "Sellpy - Tröjor & Koftor (bred, alla märken)",
     "title": "Ralph Lauren, Tröja, Strl: M",
     "price": 70,
@@ -603,60 +658,5 @@
     "url": "https://www.sellpy.se/item/WQJwOcnL9S",
     "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-4/L3TqoGURbU-5c99-0.jpg",
     "found_at": "2026-12-15T02:46:13Z"
-  },
-  {
-    "search_name": "Sellpy - Jackor & Ytterkläder (bred, alla märken)",
-    "title": "Nike Sportswear, Bomberjacka, Strl: M",
-    "price": 55,
-    "currency": "SEK",
-    "brand": "Nike Sportswear",
-    "size": "",
-    "url": "https://www.sellpy.se/item/7gQnkS9LRk",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-5/A3nraVnJd6-19fd-0.jpg",
-    "found_at": "2026-12-15T02:46:14Z"
-  },
-  {
-    "search_name": "Sellpy - Grova stickade koftor",
-    "title": "Jacks, Kofta, Strl: M",
-    "price": 75,
-    "currency": "SEK",
-    "brand": "Jacks",
-    "size": "",
-    "url": "https://www.sellpy.se/item/42uVUXMrlL",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-5-k-4/42uVUXMrlL-0d6b-0.jpg",
-    "found_at": "2026-12-15T02:46:16Z"
-  },
-  {
-    "search_name": "Sellpy - Grova stickade koftor",
-    "title": "Clipper, Kofta, Strl: M",
-    "price": 70,
-    "currency": "SEK",
-    "brand": "Clipper",
-    "size": "",
-    "url": "https://www.sellpy.se/item/ZQnBmIpgy5",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-2-k-9/ZQnBmIpgy5-b39c-0.jpg",
-    "found_at": "2026-12-15T02:46:18Z"
-  },
-  {
-    "search_name": "Sellpy - Höstjackor (bred, ej H&M/Vero Moda)",
-    "title": "Bomb Boogie, Safarijacka, Strl: M",
-    "price": 70,
-    "currency": "SEK",
-    "brand": "Bomb Boogie",
-    "size": "",
-    "url": "https://www.sellpy.se/item/rGXygpk8dV",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-3-k-16/rGXygpk8dV-bc50-0.jpg",
-    "found_at": "2026-12-15T02:46:41Z"
-  },
-  {
-    "search_name": "Sellpy - Höstjackor (bred, ej H&M/Vero Moda)",
-    "title": "Velour, Jacka, Strl: M",
-    "price": 70,
-    "currency": "SEK",
-    "brand": "Velour",
-    "size": "",
-    "url": "https://www.sellpy.se/item/UEzqlBT4Yv",
-    "image_url": "https://prod.images.sellpy.net/fit-in/400x4096/photoRobot-standard-15-k-6/UEzqlBT4Yv-f64c-0.jpg",
-    "found_at": "2026-12-15T02:46:43Z"
   }
 ]
